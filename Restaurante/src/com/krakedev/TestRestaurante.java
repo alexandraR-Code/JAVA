@@ -5,7 +5,7 @@ public class TestRestaurante {
 	public static void main(String[] args) {
 		Restaurante rest1;
 		rest1 = new Restaurante();
-		System.out.println("====Testaurante 1====");
+		System.out.println("====Restaurante 1====");
 		rest1.nombre = "ORIGEN by Jorge Rausch";
 		rest1.direccion = "Eugenio Espejo y Julio Moreno";
 		rest1.calificacion = 7.8;
